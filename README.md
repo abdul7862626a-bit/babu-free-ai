@@ -151,6 +151,52 @@ address `http://localhost:3001/v1` with the same unified key and model `auto`.
 Remember: the app is Claude Code, but the brain answering is a free model.
 Good for practice and side projects.
 
+## Install direct into Claude — 16 ready skills
+
+This repo also gives Claude Code 16 skills, made for babu's work:
+
+- **video-editing** — cut clips, make vertical Shorts/Reels, hook text,
+  subtitles, join clips, fix audio (ffmpeg recipes inside).
+- **graphic-design** — thumbnails, banners, logos, posters at exact sizes.
+- **data-analysis** — clean data, find trends and top performers, clear charts.
+- **marketing** — hooks, titles, captions, hashtags, posting plan, growth checks.
+- **youtube-growth** — titles, thumbnail CTR, retention, schedule, Studio
+  analytics, monetization path.
+- **facebook-growth** — Reels, captions that get comments, posting rhythm,
+  avoiding copyright blocks.
+- **script-writing** — Urdu/Hindi storytelling scripts: hooks, emotion,
+  60-second structure, voiceover matching the picture.
+- **website-builder** — modern interactive websites, mobile-first, free
+  deploy on GitHub Pages.
+- **game-builder** — playable browser games (Canvas/Three.js), phone
+  controls, start to finish in one file.
+- **seo** — keywords, ranking titles/descriptions for Google and YouTube.
+- **copywriting** — ads, product descriptions, sales messages that sell.
+- **social-media-manager** — weekly content calendar, captions per platform,
+  one video posted everywhere, weekly review.
+- **freelancing** — Fiverr/Upwork gigs, pricing, client messages, safe delivery.
+- **business-ideas** — small online businesses, validation, first customers,
+  simple money math.
+- **photo-editing** — resize/crop for every platform, background remove,
+  enhance, compress (free tools + commands).
+- **english-learning** — daily practice plan, work vocabulary, gentle
+  corrections, speaking confidence.
+
+Install them with one command (safe to run again, no downloads):
+
+**Windows (PowerShell):** `.\install-claude.ps1`
+**Mac / Linux:** `./install-claude.sh`
+
+The script copies each skill into Claude Code's skills folder
+(`~/.claude/skills/<name>/SKILL.md`) and prints the 3 connection lines from
+Step 4. Then **restart Claude Code** — the skills appear automatically and
+Claude uses them when your request matches (for example: "make a thumbnail"
+uses graphic-design; "cut this video into a Short" uses video-editing).
+
+The skills run on your free tokens from Step 3 — your own free keys, inside
+each company's free limits. A lot of free help every day, honestly not
+unlimited.
+
 ## Every day after that
 
 1. Open a terminal in this folder.
