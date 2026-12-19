@@ -38,7 +38,7 @@ Claude Code connects to it, the answers come from free models, not real Claude.
 Open a terminal (Windows: PowerShell; Mac: Terminal) and run:
 
 ```bash
-git clone <this-repo-url> babu-free-ai
+git clone https://github.com/abdul7862626a-bit/babu-free-ai.git
 cd babu-free-ai
 ```
 
@@ -88,6 +88,40 @@ Keep that terminal window open while you use it. To stop, press `Ctrl+C`.
 
 **Never share your keys with anyone. Never paste them in chat. Only into the
 dashboard on your own computer.**
+
+### All the free keys you can get (checked 2026-12-18)
+
+More keys = more free AI every day. Free amounts and rules change often, so
+if a number here looks different on the company's site, believe their site.
+**Start with the first three** — they are the easiest and strongest.
+
+| Provider | Free offer | Get free key | Card needed? | Note |
+|---|---|---|---|---|
+| ⭐ Google AI Studio (Gemini) | Free every day, limits per model (Flash-Lite about 500 requests/day) | https://aistudio.google.com/apikey | No | **Start with this.** Google may use free-tier prompts to improve its models — no secrets. |
+| ⭐ Groq | Free plan, about 100–1,000 requests/day per model, very fast | https://console.groq.com/keys | No | **Start with this.** Sign up with email, Google, or GitHub. |
+| ⭐ OpenRouter | Free models (name ends in `:free`), 50 requests/day | https://openrouter.ai/keys | No | **Start with this.** One key, many companies' models. |
+| GitHub Models | Free, 50–150 requests/day per model | https://github.com/settings/tokens | No | You already have GitHub. Make a fine-grained token with Models = read-only. Small requests only (8K tokens in). |
+| Cloudflare Workers AI | 10,000 "Neurons" free every day | https://dash.cloudflare.com | No | Sign up free, then AI → Workers AI. When the day's amount finishes, it stops — no surprise bill. |
+| NVIDIA NIM | Free to test, about 40 requests/minute | https://build.nvidia.com | No | Testing/evaluation only, not for a business product. May ask phone verification. |
+| Z.ai (GLM) | GLM Flash models are $0 | https://z.ai/manage-apikey/apikey-list | No | Free Flash models only; bigger GLM models cost money on the same key, so pick Flash models. |
+| SambaNova | 20 requests/day per model, 200K tokens/day | https://cloud.sambanova.ai | No | Small daily amount, but big models. Do not add a payment method or free tier ends. |
+| Cohere | Trial key, 1,000 calls/month | https://dashboard.cohere.com/api-keys | No | Trial = learning only. **Not allowed for business/commercial use.** |
+| SiliconFlow | $1 free credit + some small free models | https://cloud.siliconflow.com/account/ak | No | Global site gives $1 credit. Free-model list changes; check their pricing page. |
+| Fireworks AI | $1 one-time trial credit | https://fireworks.ai | No | Small trial only — when the $1 finishes, it stops until you pay. |
+| OVHcloud AI Endpoints | No key needed, 2 requests/minute per model | No signup — already built into FreeLLMAPI | No | Slow but truly free, no account. |
+| AI Horde | No key needed (or free account for better priority) | https://aihorde.net | No | Volunteers' computers answer you — slow queue, and **never send private things**. |
+| Pollinations | No key needed, 1 request every 45 seconds, 100/day | https://enter.pollinations.ai/keys | No | Very slow free lane; good as a backup only. |
+
+**Free, but a card is needed first** (only if you want — never required):
+
+| Provider | Free offer | Get free key | Card needed? | Note |
+|---|---|---|---|---|
+| Cerebras | $5 trial credit, 30 days | https://cloud.cerebras.ai | Yes | Very fast, but trial ends after 30 days. Adding a card costs nothing by itself. |
+| Vercel AI Gateway | $5 credit every month | https://vercel.com/dashboard/ai-gateway/api-keys | Yes | $5/month free stops forever if you ever buy credits. |
+
+**Not free anymore** (old videos may still say free — they are out of date):
+Mistral, Hugging Face, Together AI, DeepSeek, Moonshot (Kimi), DeepInfra,
+and Novita now want payment before API use. Skip them.
 
 ## Step 4 — Connect Claude Code
 
